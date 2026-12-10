@@ -17,3 +17,7 @@ Always save a backup of the module's coding before you change it, and test each 
 ## Sources
 
 Merged from community cheat sheets and public coding lists: see [SOURCES.txt](SOURCES.txt) for each source and its author. Thank you to everyone who shared their codes.
+
+## Licence
+
+The community cheat sheets this file includes (packetpilot/bmw-f and its forks) are GPL-3.0, so this collection is shared under the GPL-3.0 too: see [LICENSE](LICENSE). Each source and author is credited in [SOURCES.txt](SOURCES.txt).
