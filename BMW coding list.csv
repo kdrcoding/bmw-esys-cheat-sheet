@@ -320,6 +320,153 @@ CMB_MEDIA,MY_INFO_SUPPORTED_PIOS,Change to own preference,"Máximo de mensajes /
 CMB_MEDIA,RINGTONE,Change to own preference,Cambiar el tono de llamada del teléfono del coche / bluetooth (group 3001 TELEPHONE_PARAM.) (default: ring_tone2),"F30,F030","Google Sheet F30 coding list (Spanish, autoescaner.com)"
 CMB_MEDIA,RINGTONE,ring_tone2,Ringtone and Inband Ringing - Ringtone choice (if Inband Ringing is off),F-SERIES,Dauxdu/bmw-coding e-sys/02-Codings + 03-Features
 CMB_MEDIA,SYS_EIN_AUS,aktiv,Voice Control - Basic voice recognition,F-SERIES,Dauxdu/bmw-coding e-sys/02-Codings + 03-Features
+Configurazione interna modulo,Parametro di configurazione: 1 VERZUG.,1 VERZUG,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: 58G.,58G,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: _WARNUNG_KLEMME.,_WARNUNG_KLEMME,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: A AUTO AKTIV.,A AUTO AKTIV,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: A_TASTER_LIN.,A_TASTER_LIN,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: ABBREC.,ABBREC,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: ABSCHALT_VERZ.,ABSCHALT_VERZ,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: ABSCHALTUNG.,ABSCHALTUNG,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: ABSCHALTUNG_12STD.,ABSCHALTUNG_12STD,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: AKTIVIER ENPRELL.,AKTIVIER ENPRELL,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: AKTIVII.,AKTIVII,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: AUS BEI ANH.,AUS BEI ANH,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: BATTERY RESCUE MODE.,BATTERY RESCUE MODE,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: BIXENON FL.,BIXENON FL,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: BIXENON LH.,BIXENON LH,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: BIXENON.,BIXENON,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: BL1_DEAKTIVIERT_BEI_SL2_DEFEKT.,BL1_DEAKTIVIERT_BEI_SL2_DEFEKT,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: BREMS.,BREMS,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: BREMSE.,BREMSE,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: COP_SW_VERSION_HIGH.,COP_SW_VERSION_HIGH,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: COP_SW_VERSION_LOW.,COP_SW_VERSION_LOW,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: DATA_DEF_TIME_OUT.,DATA_DEF_TIME_OUT,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: DATA_TIME_OUT.,DATA_TIME_OUT,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: DUAL.,DUAL,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: DUAL_PROZ.,DUAL_PROZ,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: DUAL_TKONST.,DUAL_TKONST,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: DUAL_ULIMIT.,DUAL_ULIMIT,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: DUAL_VHIGH.,DUAL_VHIGH,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: DUAL_VLOW.,DUAL_VLOW,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: DUMP.,DUMP,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: E3_HORI_BF.,E3_HORI_BF,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: E3_HORI_FA.,E3_HORI_FA,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: E3_VERT_BF.,E3_VERT_BF,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: E3_VERT_FA.,E3_VERT_FA,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: EINSCHALT_VERZ.,EINSCHALT_VERZ,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: ELSV.,ELSV,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: ELSV_PORTIERUNG_ELSV_MOEGLICH.,ELSV_PORTIERUNG_ELSV_MOEGLICH,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: ELSV_VORHANDEN.,ELSV_VORHANDEN,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: ERR_PERIODE.,ERR_PERIODE,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: ERUNG.,ERUNG,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: ESS DEAKTIVIERT BE.,ESS DEAKTIVIERT BE,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: ESS ERSCHEINUNGSBILD.,ESS ERSCHEINUNGSBILD,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: ESS OFF VERZ.,ESS OFF VERZ,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: ESS ON VERZ.,ESS ON VERZ,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: ESS T MIN ABS AKTIV.,ESS T MIN ABS AKTIV,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: ESS.,ESS,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: FAKTOR.,FAKTOR,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: FKT_MIT.,FKT_MIT,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: FLB_INTERMITTIEREND.,FLB_INTERMITTIEREND,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: FLC AKTIV.,FLC AKTIV,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: FLC DEAKTIVIE.,FLC DEAKTIVIE,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: FMH_FFB_SPFN_TIME.,FMH_FFB_SPFN_TIME,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: FOMEHO VERL.,FOMEHO VERL,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: FOMEHO WIEDERHOLSPERRE.,FOMEHO WIEDERHOLSPERRE,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: FRM_COP_PARAM.,FRM_COP_PARAM,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: FRM_ELSV_PARAMETER.,FRM_ELSV_PARAMETER,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: FRM_LAMPMAP.,FRM_LAMPMAP,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: FRM_SPANNUNGS_VERHALTEN.,FRM_SPANNUNGS_VERHALTEN,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: FRM_U_EFFEKTIV.,FRM_U_EFFEKTIV,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: FUNKTION.,FUNKTION,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: FUNKTION_RES.,FUNKTION_RES,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: H8 NICHT VERBAUT.,H8 NICHT VERBAUT,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: HELLIGKEIT.,HELLIGKEIT,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: HYST_KL_30.,HYST_KL_30,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: KL15.,KL15,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: KLSO ABSCHALT.,KLSO ABSCHALT,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: KOMFORTLICHT ABSCHALTUNG ENABLE.,KOMFORTLICHT ABSCHALTUNG ENABLE,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: LAMP_MAP.,LAMP_MAP,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: LAMP_MAP_PARA_SATZ_01.,LAMP_MAP_PARA_SATZ_01,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: LAMP_MAP_PARA_SATZ_03.,LAMP_MAP_PARA_SATZ_03,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: LAMP_MAP_PARA_SATZ_04.,LAMP_MAP_PARA_SATZ_04,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: LAMP_MAP_PARA_SATZ_08.,LAMP_MAP_PARA_SATZ_08,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: LDS LIN.,LDS LIN,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: LDS VERZ KODIERUNG.,LDS VERZ KODIERUNG,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: LICHT.,LICHT,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: LKLR AUS.,LKLR AUS,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: LOAD.,LOAD,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: LSV_.,LSV_,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: LSV_ANZ_MIN_HALL_MEM_LG.,LSV_ANZ_MIN_HALL_MEM_LG,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: LSV_ANZ_MIN_HALL_MEM_NG.,LSV_ANZ_MIN_HALL_MEM_NG,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: LSV_I_TH_BLOCK.,LSV_I_TH_BLOCK,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: LSV_I_TH_RELAISKLEBER_.,LSV_I_TH_RELAISKLEBER_,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: LSV_I_TH_SC_-.,LSV_I_TH_SC_-,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: LSV_MAX_ANZ_BLOCKFAHRTEN.,LSV_MAX_ANZ_BLOCKFAHRTEN,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: LSV_MAX_HALL_VERSTELLUNG_LG.,LSV_MAX_HALL_VERSTELLUNG_LG,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: LSV_MAX_HALL_VERSTELLUNG_NG.,LSV_MAX_HALL_VERSTELLUNG_NG,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: LSV_MOTOR_NACHLAUF.,LSV_MOTOR_NACHLAUF,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: LSV_OFFSET.,LSV_OFFSET,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: LSV_OFFSET_LG.,LSV_OFFSET_LG,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: LSV_RATION_LG.,LSV_RATION_LG,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: LSV_RATION_NG.,LSV_RATION_NG,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: LSV_SST_ABSTAND_.,LSV_SST_ABSTAND_,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: LSV_SST_ABSTAND_AUSGEFAHREN.,LSV_SST_ABSTAND_AUSGEFAHREN,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: LSV_SST_ABSTAND_EINGEFAHREN.,LSV_SST_ABSTAND_EINGEFAHREN,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: LSV_SST_ABSTAND_UNTEN.,LSV_SST_ABSTAND_UNTEN,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: LSV_T2_BLOCK_FILTER_1.,LSV_T2_BLOCK_FILTER_1,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: LSV_T2_SC_FILTER _.,LSV_T2_SC_FILTER _,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: LSV_TH_MOD.,LSV_TH_MOD,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: LSV_TH_MOD_ABK_CONST_C2.,LSV_TH_MOD_ABK_CONST_C2,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: LSV_TH_MOD_ABK_CONST_C3.,LSV_TH_MOD_ABK_CONST_C3,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: LSV_TH_MOD_ABK_CONST_C4.,LSV_TH_MOD_ABK_CONST_C4,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: LSV_TH_MOD_AUFH_CONST_C1.,LSV_TH_MOD_AUFH_CONST_C1,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: LSV_TH_MOD_MAX.,LSV_TH_MOD_MAX,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: LSV_TH_MOD_MIN.,LSV_TH_MOD_MIN,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: LSV_TI_BLOCK_INTERVALL _.,LSV_TI_BLOCK_INTERVALL _,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: LSV_TI_SC_INTERVAL _.,LSV_TI_SC_INTERVAL _,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: MAX_AKTIVIERUNG_EINSTIEG.,MAX_AKTIVIERUNG_EINSTIEG,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: MAX_DEAKTIVIERUNG_EINSTIEG.,MAX_DEAKTIVIERUNG_EINSTIEG,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: MAX_KRUEMM.,MAX_KRUEMM,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: MAX_TIME.,MAX_TIME,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: MIT STA.,MIT STA,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: MIT.,MIT,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: MODUS.,MODUS,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: NOTLAU.,NOTLAU,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: NOTLAUF_GESCHW.,NOTLAUF_GESCHW,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: NSW AUS BEI FL.,NSW AUS BEI FL,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: OBEN.,OBEN,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: OFFSET_GESCHW.,OFFSET_GESCHW,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: PARA_SATZ_02.,PARA_SATZ_02,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: PARA_SATZ_05.,PARA_SATZ_05,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: PARA_SATZ_06.,PARA_SATZ_06,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: PARA_SATZ_07.,PARA_SATZ_07,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: PRIO_ACHSEN.,PRIO_ACHSEN,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: REF_DEMO.,REF_DEMO,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: REMOTELIGHT_STATUS.,REMOTELIGHT_STATUS,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: REMOTELIGHT_WIEDERHOLUNGEI.,REMOTELIGHT_WIEDERHOLUNGEI,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: SCHLUSS.,SCHLUSS,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: SCHLUSSL.,SCHLUSSL,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: SCHUTZ.,SCHUTZ,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: SCHUTZ_VFL.,SCHUTZ_VFL,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: SL1_DEAKTIVIERT_BEI_SL2_DEFEKT.,SL1_DEAKTIVIERT_BEI_SL2_DEFEKT,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: SPG.,SPG,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: STEUERUNG_DL.,STEUERUNG_DL,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: STEUERUNG_FRAZ_VORNE.,STEUERUNG_FRAZ_VORNE,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: STEUERUNG_LICHTRING.,STEUERUNG_LICHTRING,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: UNOM.,UNOM,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: V_HI_AUTOB.,V_HI_AUTOB,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: V_HI_STADT.,V_HI_STADT,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: V_LO_AUTOB.,V_LO_AUTOB,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: V_LO_STADT.,V_LO_STADT,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: V_MID_LANDSTR.,V_MID_LANDSTR,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: V_MIN_KRUEMM.,V_MIN_KRUEMM,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: VERZ_REF_DEMO.,VERZ_REF_DEMO,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: WEG_GERADE.,WEG_GERADE,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: WIEDERHOLSPERRE.,WIEDERHOLSPERRE,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: XENON.,XENON,,,extra: batticode-f10-frm
+Configurazione interna modulo,Parametro di configurazione: ZV GESICHERT.,ZV GESICHERT,,,extra: batticode-f10-frm
 DKOMBI2,GESCHWINDIGKEIT_ANZ_Y,m_sport,"Speedometer needle beyond 263 km/h (with 330 km/h scale, MPA_ENABLE in group 3000)","G30,G030,G31",rweijnen/BMW-G31-coding (README)
 DKOMBI2,GESCHWINDIGKEIT_EFF_X,m_sport,"Speedometer needle beyond 263 km/h (with 330 km/h scale, MPA_ENABLE in group 3000)","G30,G030,G31",rweijnen/BMW-G31-coding (README)
 DKOMBI4,CC_MELDUNG_0296,nicht_aktiv,"Hide ""Emergency call system malfunction"" (group 300A)","G05,G005",shams-in/bmw-g05-coding (README)
@@ -350,6 +497,7 @@ DSC,C_SLD_vmin_kmh,(adjustable),Speed limiter: adjustable range,"F54,F056,F55,F5
 DSC,C_Wunschgeschw_ACC_max_kmh,(adjustable),ACC: maximum and minimum set speed - suggested: Speed in km/h from the E-Sys list.,"F54,F056,F55,F56",SaxMachine/fdl-scout data/codings/*.yaml
 DSC,C_Wunschgeschw_min_kmh,(adjustable),ACC: maximum and minimum set speed - suggested: Speed in km/h from the E-Sys list.,"F54,F056,F55,F56",SaxMachine/fdl-scout data/codings/*.yaml
 DSC,QdmKfvSportIndividualisierbarDep,Individualisierbar,Customisable Sport mode,"F54,F056,F56",SaxMachine/fdl-scout data/codings/*.yaml
+Effetto dissolvenza (Soft-On/Off).,Effetto dissolvenza (Soft-On/Off).,DIMM_PWM,,,extra: batticode-f10-frm
 EGS,Applikation_LC,aktiv,Activating Paddle Shifting - Launch Control (requires 2TB in the FA),F-SERIES,Dauxdu/bmw-coding e-sys/02-Codings + 03-Features
 EGS,Segeln,aktiv,Coasting in Eco Pro (Segeln / Sailing) - Coasting — Part 4,F-SERIES,Dauxdu/bmw-coding e-sys/02-Codings + 03-Features
 EGS,Sportschalter,aktiv,Activating Paddle Shifting - Sport shift logic,F-SERIES,Dauxdu/bmw-coding e-sys/02-Codings + 03-Features
@@ -496,6 +644,7 @@ FZD,Buzzer level low,(adjustable),Volume and duration of the alarm chirp - sugge
 FZD,Innenraumschutz,(adjustable),"Alarm: interior protection, tilt sensor and OBD port - suggested: aktiv / nicht aktiv for each.","F54,F056,F55,F56,F57,F60",SaxMachine/fdl-scout data/codings/*.yaml
 FZD,Neigungssensor,(adjustable),"Alarm: interior protection, tilt sensor and OBD port - suggested: aktiv / nicht aktiv for each.","F54,F056,F55,F56,F57,F60",SaxMachine/fdl-scout data/codings/*.yaml
 FZD,OBD-Alarm,(adjustable),"Alarm: interior protection, tilt sensor and OBD port - suggested: aktiv / nicht aktiv for each.","F54,F056,F55,F56,F57,F60",SaxMachine/fdl-scout data/codings/*.yaml
+Gestione frequenza o modalità lampeggio.,"Definisce come e quando le luci devono lampeggiare (es. chiusura, allarme).",ECE_BLINKFREQUENZ_TRAIL,,,extra: batticode-f10-frm
 HKFM,DREHZAL_SEGMENT_OEFF,50 58 58 58 58 58 58 58 45,Smooth Trunk Opening (No Bump) - Smooth opening without a bump,F-SERIES,Dauxdu/bmw-coding e-sys/02-Codings + 03-Features
 HKFM,DREHZAL_SEGMENT_SCHL,20 30 58 58 58 58 58 58 45,Smooth Trunk Closing (No Bump) - Smooth closing without a bump,F-SERIES,Dauxdu/bmw-coding e-sys/02-Codings + 03-Features
 HKFM,MECH_DRUK_AUTO_SCH,aktiv,Makes liftgate close if pressure applied (2015) (group: 3010) (worked: Y),"F15,F015",Google Sheet F15 coding list
@@ -1021,6 +1170,64 @@ KOMBI,ST_TLC_TIMEOUT,aktiv (01),Change made by VO coding option 5AS (Driving Ass
 KOMBI,TLC_VERBAUT,aktiv (01),Change made by VO coding option 5AS (Driving Assistant); before: nicht_aktiv (00),"F60,F056","butterflywaltz/BMW_Coding FDL Codes/*.txt (MINI F60, 5AS VO changes)"
 KOMBI,TNK_SCHWELLE_RESERVE,(adjustable),Fuel reserve threshold - suggested: lower or higher value,"F54,F056,F55,F56,F57,F60",SaxMachine/fdl-scout data/codings/*.yaml
 KOMBI,TSM_ENABLE,aktiv,Road sign memory in the cluster (TSM),"F54,F056,F55,F56",SaxMachine/fdl-scout data/codings/*.yaml
+Luci stop lampeggianti in frenata violenta.,Luci stop lampeggianti in frenata violenta.,ESS_ECE_BLINKFREQUENZ,,,extra: batticode-f10-frm
+Luci stop lampeggianti in frenata violenta.,Luci stop lampeggianti in frenata violenta.,ESS_ECE_ZYKLEN,,,extra: batticode-f10-frm
+Parametro per Abbaglianti (High Beam),Controlla il comportamento di: Abbaglianti (High Beam).,SCHUTZ_FL,,,extra: batticode-f10-frm
+Parametro per Abbaglianti (High Beam) + Attivo,Controlla il comportamento di: Abbaglianti (High Beam) + Attivo.,DUAL_SPG_AKTIV_FL,,,extra: batticode-f10-frm
+Parametro per Anabbaglianti (Low Beam),Controlla il comportamento di: Anabbaglianti (Low Beam).,SCHUTZ_AL,,,extra: batticode-f10-frm
+Parametro per Anabbaglianti (Low Beam) + Attivo,Controlla il comportamento di: Anabbaglianti (Low Beam) + Attivo.,DUAL_SPG_AKTIV_AL,,,extra: batticode-f10-frm
+Parametro per Attivo,Controlla il comportamento di: Attivo.,AKTIV,,,extra: batticode-f10-frm
+Parametro per Attivo,Controlla il comportamento di: Attivo.,AKTIV_KL3O,,,extra: batticode-f10-frm
+Parametro per Attivo,Controlla il comportamento di: Attivo.,DUAL_SPG_AKTIV,,,extra: batticode-f10-frm
+Parametro per Attivo,Controlla il comportamento di: Attivo.,DUAL_SPG_AKTIV_CL,,,extra: batticode-f10-frm
+Parametro per Attivo,Controlla il comportamento di: Attivo.,DUAL_SPG_AKTIV_KL_,,,extra: batticode-f10-frm
+Parametro per Attivo,Controlla il comportamento di: Attivo.,DUAL_SPG_AKTIV_KL_VA,,,extra: batticode-f10-frm
+Parametro per Attivo,Controlla il comportamento di: Attivo.,DUAL_SPG_AKTIV_POL,,,extra: batticode-f10-frm
+Parametro per Attivo,Controlla il comportamento di: Attivo.,DUAL_SPG_AKTIV_SM,,,extra: batticode-f10-frm
+Parametro per Attivo,Controlla il comportamento di: Attivo.,DUAL_SPG_AKTIV_VFL,,,extra: batticode-f10-frm
+Parametro per Attivo,Controlla il comportamento di: Attivo.,EINSTIEGSH_LN_AKTIV,,,extra: batticode-f10-frm
+Parametro per Attivo,Controlla il comportamento di: Attivo.,EINSTIEGSH_NG_AKTIV,,,extra: batticode-f10-frm
+Parametro per Attivo,Controlla il comportamento di: Attivo.,ELSV_STOPP_BEI_KL5O_AKTIV,,,extra: batticode-f10-frm
+Parametro per Attivo,Controlla il comportamento di: Attivo.,MAX_AKTIVER_EINSTIEG_AKTIV,,,extra: batticode-f10-frm
+Parametro per Attivo,Controlla il comportamento di: Attivo.,MAX_DEAKTIVIER_EINSTIEG_AKTIV,,,extra: batticode-f10-frm
+Parametro per Attivo,Controlla il comportamento di: Attivo.,MEM_VERST_AKTIV,,,extra: batticode-f10-frm
+Parametro per Attivo,Controlla il comportamento di: Attivo.,SPG_AKTIV,,,extra: batticode-f10-frm
+Parametro per Attivo,Controlla il comportamento di: Attivo.,SPG_AKTIV_RESERVE,,,extra: batticode-f10-frm
+Parametro per Attivo,Controlla il comportamento di: Attivo.,SPG_AKTIV_TWL,,,extra: batticode-f10-frm
+Parametro per Brake Force Display (Stop Emergenza),Controlla il comportamento di: Brake Force Display (Stop Emergenza).,BFD_ERSATZ_BEI_SL2_DEFEKT,,,extra: batticode-f10-frm
+Parametro per Brake Force Display (Stop Emergenza) + Attivo,Controlla il comportamento di: Brake Force Display (Stop Emergenza) + Attivo.,SPG_AKTIV_BFD,,,extra: batticode-f10-frm
+Parametro per Driver Fari (Headlight Driver),Controlla il comportamento di: Driver Fari (Headlight Driver).,TMS_ID_LINKS,,,extra: batticode-f10-frm
+Parametro per Driver Fari (Headlight Driver),Controlla il comportamento di: Driver Fari (Headlight Driver).,TMS_ID_RECHTS,,,extra: batticode-f10-frm
+Parametro per Fendinebbia Ant. (Fog Lights),Controlla il comportamento di: Fendinebbia Ant. (Fog Lights).,FLB_NSW,,,extra: batticode-f10-frm
+Parametro per Fendinebbia Ant. (Fog Lights),Controlla il comportamento di: Fendinebbia Ant. (Fog Lights).,FUNKTION_NSW,,,extra: batticode-f10-frm
+Parametro per Fendinebbia Ant. (Fog Lights),Controlla il comportamento di: Fendinebbia Ant. (Fog Lights).,NSW_AUTOBAHN,,,extra: batticode-f10-frm
+Parametro per Fendinebbia Ant. (Fog Lights),Controlla il comportamento di: Fendinebbia Ant. (Fog Lights).,SCHUTZ_NSW,,,extra: batticode-f10-frm
+Parametro per Fendinebbia Ant. (Fog Lights),Controlla il comportamento di: Fendinebbia Ant. (Fog Lights).,V_NSW,,,extra: batticode-f10-frm
+Parametro per Fendinebbia Ant. (Fog Lights) + Attivo,Controlla il comportamento di: Fendinebbia Ant. (Fog Lights) + Attivo.,DUAL_SPG_AKTIV_NSW,,,extra: batticode-f10-frm
+Parametro per Finestrini (Windows),Controlla il comportamento di: Finestrini (Windows).,FH_BLOCKO1,,,extra: batticode-f10-frm
+Parametro per Finestrini (Windows),Controlla il comportamento di: Finestrini (Windows).,FH_BLOCKOO,,,extra: batticode-f10-frm
+Parametro per Finestrini (Windows),Controlla il comportamento di: Finestrini (Windows).,FH_PARAMETER_00,,,extra: batticode-f10-frm
+Parametro per Finestrini (Windows),Controlla il comportamento di: Finestrini (Windows).,FH_PARAMETER_01,,,extra: batticode-f10-frm
+Parametro per Frecce (Turn Signals) + Attivo,Controlla il comportamento di: Frecce (Turn Signals) + Attivo.,AKTIV_FRA,,,extra: batticode-f10-frm
+Parametro per Frecce (Turn Signals) + Attivo,Controlla il comportamento di: Frecce (Turn Signals) + Attivo.,DUAL_SPG_AKTIV_FRA,,,extra: batticode-f10-frm
+Parametro per Luci Diurne (DRL),Controlla il comportamento di: Luci Diurne (DRL).,DUMP_SCHUTZ_TFL,,,extra: batticode-f10-frm
+Parametro per Luci Diurne (DRL),Controlla il comportamento di: Luci Diurne (DRL).,FLB_TFL,,,extra: batticode-f10-frm
+Parametro per Luci Diurne (DRL) + Attivo,Controlla il comportamento di: Luci Diurne (DRL) + Attivo.,DUAL_SPG_AKTIV_TFL,,,extra: batticode-f10-frm
+Parametro per Luci Ingombro (Sidemarkers),Controlla il comportamento di: Luci Ingombro (Sidemarkers).,STEUERUNG_SML,,,extra: batticode-f10-frm
+Parametro per Luci Interne (Interior),Controlla il comportamento di: Luci Interne (Interior).,SCHUTZ_IB_IL,,,extra: batticode-f10-frm
+Parametro per Luci Interne (Interior) + Attivo,Controlla il comportamento di: Luci Interne (Interior) + Attivo.,DUAL_SPG_AKTIV_IB_IL,,,extra: batticode-f10-frm
+Parametro per Luci Interne (Interior) + Attivo,Controlla il comportamento di: Luci Interne (Interior) + Attivo.,DUAL_SPG_AKTIV_IB_IL2,,,extra: batticode-f10-frm
+Parametro per Luci Posizione (Standing Lights) + Attivo,Controlla il comportamento di: Luci Posizione (Standing Lights) + Attivo.,DUAL_SPG_AKTIV_2_SL,,,extra: batticode-f10-frm
+Parametro per Luci Stop (Brake Lights) + Attivo,Controlla il comportamento di: Luci Stop (Brake Lights) + Attivo.,DUAL_SPG_AKTIV_BL_,,,extra: batticode-f10-frm
+Parametro per Luci Targa (License Plate),Controlla il comportamento di: Luci Targa (License Plate).,KZL,,,extra: batticode-f10-frm
+Parametro per Luci Targa (License Plate) + Attivo,Controlla il comportamento di: Luci Targa (License Plate) + Attivo.,DUAL_SPG_AKTIV_KZL,,,extra: batticode-f10-frm
+Parametro per Regolazione Fari (Leveling),Controlla il comportamento di: Regolazione Fari (Leveling).,STEUERUNG_LWR,,,extra: batticode-f10-frm
+Parametro per Regolazione Fari (Leveling) + Driver Fari (Headlight Driver) + Luci Adattive (Adaptive Lights),Controlla il comportamento di: Regolazione Fari (Leveling) + Driver Fari (Headlight Driver) + Luci Adattive (Adaptive Lights).,FRM_TMS_AHL_LWR,,,extra: batticode-f10-frm
+Parametro per Retromarcia (Reverse Lights),Controlla il comportamento di: Retromarcia (Reverse Lights).,SCHUTZ_RFS,,,extra: batticode-f10-frm
+Parametro per Retromarcia (Reverse Lights) + Attivo,Controlla il comportamento di: Retromarcia (Reverse Lights) + Attivo.,DUAL_SPG_AKTIV_RFS,,,extra: batticode-f10-frm
+Parametro per Retronebbia (Rear Fog),Controlla il comportamento di: Retronebbia (Rear Fog).,NSL_ERSATZ_BEI_SL2_DEFEKT,,,extra: batticode-f10-frm
+Parametro per Retronebbia (Rear Fog),Controlla il comportamento di: Retronebbia (Rear Fog).,NSL_PROZ_BEI_SL2_DEF,,,extra: batticode-f10-frm
+Parametro per Retronebbia (Rear Fog) + Attivo,Controlla il comportamento di: Retronebbia (Rear Fog) + Attivo.,SPG_AKTIV_NSL,,,extra: batticode-f10-frm
 PMA,AKT_RUECKWAERTSROLLEN,aktiv,Camera When Rolling Backwards - Camera turns on when rolling backwards without engaging R,F-SERIES,Dauxdu/bmw-coding e-sys/02-Codings + 03-Features
 PMA,aktivierung_rueckwaertsrollen,01,Rear camera and sensors when the car rolls back without reverse engaged,"F54,F056,F56",SaxMachine/fdl-scout data/codings/*.yaml
 PMA,CUT_OFF_SPEED,Change to own preference,Velocidad máxima cuando se ve una advertencia visible y audible con PDC (km / h en hexadecima) (group 3001 PdcVehicleConfig) (default: werte = 0F),"F30,F030","Google Sheet F30 coding list (Spanish, autoescaner.com)"
@@ -1037,6 +1244,24 @@ PMA2,D_SCHWELLE_1_KMH,Werte=FA,Distance when top and rear cameras are disabled (
 PMA2,D_SCHWELLE_2_KMH,Werte=FA,Distance when top and rear cameras are disabled (group: 300B) (worked: Y) (note: This took a while to take. I ended up coding one by one (value change > save > code > reload PMA2 > check value > then repeat for next one)),"F15,F015",Google Sheet F15 coding list
 PMA2,V_SCHWELLE_1_KMH,Werte=C8,"Speed when top and rear cameras are disabled (group: 300B) (worked: Y) (note: Top camera; C8=200 km/h; on 2018 tried value ""FF"" and it did not work; the values in the New Value column do)","F15,F015",Google Sheet F15 coding list
 PMA2,V_SCHWELLE_2_KMH,Werte=C8,Speed when top and rear cameras are disabled (group: 300B) (worked: Y) (note: Rear camera),"F15,F015",Google Sheet F15 coding list
+Presenza fisica del componente. Specifica per: Installato. (Componente: Installato),Presenza fisica del componente. Specifica per: Installato. (Componente: Installato),VERBAUT,,,extra: batticode-f10-frm
+Protezione picchi tensione (Load Dump).,Protezione picchi tensione (Load Dump).,LOAD_DUMP,,,extra: batticode-f10-frm
+Protezione picchi tensione (Load Dump).,Protezione picchi tensione (Load Dump).,LOAD_DUMP_ENTPRELL,,,extra: batticode-f10-frm
+Protezione picchi tensione (Load Dump).,Protezione picchi tensione (Load Dump).,LOAD_DUMP_SCHUTZ,,,extra: batticode-f10-frm
+Protezione picchi tensione (Load Dump).,Protezione picchi tensione (Load Dump).,LOAD_DUMP_SCHUTZ_KL_58G,,,extra: batticode-f10-frm
+Protezione picchi tensione (Load Dump).,Protezione picchi tensione (Load Dump).,LOAD_DUMP_SCHUTZ_KL_VA,,,extra: batticode-f10-frm
+Protezione picchi tensione (Load Dump).,Protezione picchi tensione (Load Dump).,LOAD_DUMP_SCHUTZ_PL,,,extra: batticode-f10-frm
+Protezione picchi tensione (Load Dump).,Protezione picchi tensione (Load Dump).,LOAD_DUMP_SCHUTZ_POL,,,extra: batticode-f10-frm
+Protezione picchi tensione (Load Dump).,Protezione picchi tensione (Load Dump).,LOAD_DUMP_SCHUTZ_SM_,,,extra: batticode-f10-frm
+Protezione picchi tensione (Load Dump).,Protezione picchi tensione (Load Dump).,LOAD_DUMP_SCHUTZ_TWL,,,extra: batticode-f10-frm
+Protezione picchi tensione (Load Dump). Specifica per: Brake Force Display (Stop Emergenza). (Componente: Brake Force Display (Stop Emergenza)),Protezione picchi tensione (Load Dump). Specifica per: Brake Force Display (Stop Emergenza). (Componente: Brake Force Display (Stop Emergenza)),LOAD_DUMP_SCHUTZ_BFD,,,extra: batticode-f10-frm
+Protezione picchi tensione (Load Dump). Specifica per: Frecce (Turn Signals). (Componente: Frecce (Turn Signals)),Protezione picchi tensione (Load Dump). Specifica per: Frecce (Turn Signals). (Componente: Frecce (Turn Signals)),LOAD_DUMP_SCHUTZ_FRA_H,,,extra: batticode-f10-frm
+Protezione picchi tensione (Load Dump). Specifica per: Frecce (Turn Signals). (Componente: Frecce (Turn Signals)),Protezione picchi tensione (Load Dump). Specifica per: Frecce (Turn Signals). (Componente: Frecce (Turn Signals)),LOAD_DUMP_SCHUTZ_FRA_V,,,extra: batticode-f10-frm
+Protezione picchi tensione (Load Dump). Specifica per: Luci Interne (Interior). (Componente: Luci Interne (Interior)),Protezione picchi tensione (Load Dump). Specifica per: Luci Interne (Interior). (Componente: Luci Interne (Interior)),LOAD_DUMP_SCHUTZ_IB_IL2,,,extra: batticode-f10-frm
+Protezione picchi tensione (Load Dump). Specifica per: Luci Posizione (Standing Lights). (Componente: Luci Posizione (Standing Lights)),Protezione picchi tensione (Load Dump). Specifica per: Luci Posizione (Standing Lights). (Componente: Luci Posizione (Standing Lights)),LOAD_DUMP_SCHUTZ_1_SL,,,extra: batticode-f10-frm
+Protezione picchi tensione (Load Dump). Specifica per: Luci Stop (Brake Lights). (Componente: Luci Stop (Brake Lights)),Protezione picchi tensione (Load Dump). Specifica per: Luci Stop (Brake Lights). (Componente: Luci Stop (Brake Lights)),LOAD_DUMP_SCHUTZ_BL,,,extra: batticode-f10-frm
+Protezione picchi tensione (Load Dump). Specifica per: Luci Stop (Brake Lights). (Componente: Luci Stop (Brake Lights)),Protezione picchi tensione (Load Dump). Specifica per: Luci Stop (Brake Lights). (Componente: Luci Stop (Brake Lights)),LOAD_DUMP_SCHUTZ_BL_M,,,extra: batticode-f10-frm
+Protezione picchi tensione (Load Dump). Specifica per: Retronebbia (Rear Fog). (Componente: Retronebbia (Rear Fog)),Protezione picchi tensione (Load Dump). Specifica per: Retronebbia (Rear Fog). (Componente: Retronebbia (Rear Fog)),LOAD_DUMP_SCHUTZ_NSL,,,extra: batticode-f10-frm
 REM,BL_L_IS_LED,aktiv,Brake light left - If you had install led bulbs. Disable on board chek for burn bulbs (group 3061) (works: Yes) (default: nicht aktiv),F3X,Google Sheet F3x coding list
 REM,BL_L_KALTUEBERWACHUNG,nicht aktiv,Brake light left - If you had install led bulbs. Disable on board chek for burn bulbs (group 3061) (works: Yes) (default: aktiv),F3X,Google Sheet F3x coding list
 REM,BL_L_WARMUEBERWACHUNG,nicht aktiv,Brake light left - If you had install led bulbs. Disable on board chek for burn bulbs (group 3061) (works: Yes) (default: aktiv),F3X,Google Sheet F3x coding list
@@ -1092,6 +1317,17 @@ REM_01,MAPPING_UNIVERSAL_6_OUTPUT,sl_2_l,Enciende la luz trasera del lado izquie
 REM_01,MAPPING_UNIVERSAL_7_OUTPUT,sl_2_r,Enciende la luz trasera del lado derecho (solo la parte interior) con DLR (group 3063 LceLampMapping2) (default: off),"F30,F030","Google Sheet F30 coding list (Spanish, autoescaner.com)"
 REM_01,V_SCHWELLE_1,werte = FF,Max. Velocidad para deshabilitar la vista de la cámara superior (FF = 255 km / h) (group 3203 PdcParkMasterVar) (default: werte = 24),"F30,F030","Google Sheet F30 coding list (Spanish, autoescaner.com)"
 REM_01,V_SCHWELLE_2,werte = FF,Velocidad máxima para deshabilitar la vista de la cámara trasera (FF = 255 km / h) (group 3203 PdcParkMasterVar) (default: werte = 0F),"F30,F030","Google Sheet F30 coding list (Spanish, autoescaner.com)"
+Ritardo o durata di una funzione.,Imposta per quanti secondi/millisecondi una funzione resta attiva o attende.,FOMEHO_TIMEOUT,,,extra: batticode-f10-frm
+Ritardo o durata di una funzione.,Imposta per quanti secondi/millisecondi una funzione resta attiva o attende.,LSV_BLOCKZEIT_HALL,,,extra: batticode-f10-frm
+Ritardo o durata di una funzione.,Imposta per quanti secondi/millisecondi una funzione resta attiva o attende.,LSV_BLOCKZEIT_STROM,,,extra: batticode-f10-frm
+Ritardo o durata di una funzione.,Imposta per quanti secondi/millisecondi una funzione resta attiva o attende.,LSV_T_OL_DELAY_1,,,extra: batticode-f10-frm
+Ritardo o durata di una funzione.,Imposta per quanti secondi/millisecondi una funzione resta attiva o attende.,LSV_T_RELAISKLEBER_DELAY,,,extra: batticode-f10-frm
+Ritardo o durata di una funzione.,Imposta per quanti secondi/millisecondi una funzione resta attiva o attende.,LSV_TH_MOD_DELAY,,,extra: batticode-f10-frm
+Ritardo o durata di una funzione.,Imposta per quanti secondi/millisecondi una funzione resta attiva o attende.,LSV_TH_MOD_DELAY_3,,,extra: batticode-f10-frm
+Ritardo o durata di una funzione.,Imposta per quanti secondi/millisecondi una funzione resta attiva o attende.,LSV_ZEIT_POSDAT_SAVE,,,extra: batticode-f10-frm
+Ritardo o durata di una funzione.,Imposta per quanti secondi/millisecondi una funzione resta attiva o attende.,LSV_ZEIT_SPANNUNG_FEHLER,,,extra: batticode-f10-frm
+Ritardo o durata di una funzione.,Imposta per quanti secondi/millisecondi una funzione resta attiva o attende.,TIMEOUT,,,extra: batticode-f10-frm
+Ritardo o durata di una funzione.,Imposta per quanti secondi/millisecondi una funzione resta attiva o attende.,ZEIT_AUTOB,,,extra: batticode-f10-frm
 SAS,C_STA_ALC_HandsOffGeschwAusschaltGrenzeKmh,FF,Hands-off Driving Assistant Pro speed limit (default 0A); check local law,"G30,G030,G31",rweijnen/BMW-G31-coding (README)
 SAS,C_STA_ALC_HandsOffGeschwAusschaltGrenzeMph,FF,Hands-off Driving Assistant Pro speed limit (default 05); check local law,"G30,G030,G31",rweijnen/BMW-G31-coding (README)
 SAS,C_STA_ALC_HandsOffGeschwEinschaltGrenzeKmh,FF,Hands-off Driving Assistant Pro speed limit (default 0A); check local law,"G30,G030,G31",rweijnen/BMW-G31-coding (README)
@@ -1132,7 +1368,36 @@ SMFA,EA_Hilfe,aktiv,Easy entry: the seat moves back when the door opens,"F54,F05
 SMFA,Gentleman,(adjustable),Gentleman function (passenger seat from the driver side) - suggested: 01 in the sources,"F01,F001,F02,F03,F04,F06,F010,F07,F007,F10,F11,F12,F13,F15,F015,F16,F18,F20,F020,F21,F22,F23,F25,F025,F26,F30,F030,F31,F32,F33,F34,F35,F36,F45,F056,F48,F54,F55,F56,F57,F80,F82,F83,F85,F86",SaxMachine/fdl-scout data/codings/*.yaml
 SMFA,Nachlauf_Schalter,(adjustable),Seat heating memory (seat module) - suggested: Wert_15 = 15 minutes; pick a longer time from the E-Sys list.,"F54,F056,F55,F56,F57,F60",SaxMachine/fdl-scout data/codings/*.yaml
 SMFA,SA_Nachlaufzeit,(adjustable),Seat heating memory (seat module) - suggested: Wert_15 = 15 minutes; pick a longer time from the E-Sys list.,"F54,F056,F55,F56,F57,F60",SaxMachine/fdl-scout data/codings/*.yaml
+Soglia di attivazione (Velocità o Luce).,Valore limite oltre il quale si attiva/disattiva una funzione (es. fari auto).,LSV_U_SCHWELLE_UNTER,,,extra: batticode-f10-frm
+Soglia di attivazione (Velocità o Luce).,Valore limite oltre il quale si attiva/disattiva una funzione (es. fari auto).,SCHWELLE_UEBER,,,extra: batticode-f10-frm
 TRSVC,SV_Activate_Speed_Limit,werte = FF,Activar la cámara de visión lateral a todas las velocidades - Parte 1 (group 3000) (default: werte = 0F),"F30,F030","Google Sheet F30 coding list (Spanish, autoescaner.com)"
 TRSVC,SV_Activate_Speed_Limit,werte=FF,Cameras While Driving - Side camera at any speed — Part 1,F-SERIES,Dauxdu/bmw-coding e-sys/02-Codings + 03-Features
 TRSVC,SV_Deactivate_Speed_Limit,werte = FF,Activar la cámara de visión lateral a todas las velocidades - Parte 2 (group 3000) (default: werte = 0F),"F30,F030","Google Sheet F30 coding list (Spanish, autoescaner.com)"
 TRSVC,SV_Deactivate_Speed_Limit,werte=FF,Cameras While Driving - Side camera at any speed — Part 2,F-SERIES,Dauxdu/bmw-coding e-sys/02-Codings + 03-Features
+Velocità minima attivazione Stop Emergenza.,Velocità minima attivazione Stop Emergenza.,ESS_GESCHW_SCHWELLE,,,extra: batticode-f10-frm
+Voltaggio effettivo (luminosità) lampadina.,Voltaggio effettivo (luminosità) lampadina.,U_EFF_58G,,,extra: batticode-f10-frm
+Voltaggio effettivo (luminosità) lampadina.,Voltaggio effettivo (luminosità) lampadina.,U_EFF_CL,,,extra: batticode-f10-frm
+Voltaggio effettivo (luminosità) lampadina.,Voltaggio effettivo (luminosità) lampadina.,U_EFF_PL,,,extra: batticode-f10-frm
+Voltaggio effettivo (luminosità) lampadina.,Voltaggio effettivo (luminosità) lampadina.,U_EFF_POL,,,extra: batticode-f10-frm
+Voltaggio effettivo (luminosità) lampadina.,Voltaggio effettivo (luminosità) lampadina.,U_EFF_SM_V,,,extra: batticode-f10-frm
+Voltaggio effettivo (luminosità) lampadina.,Voltaggio effettivo (luminosità) lampadina.,U_EFF_TWL,,,extra: batticode-f10-frm
+Voltaggio effettivo (luminosità) lampadina.,Voltaggio effettivo (luminosità) lampadina.,U_EFF_VA,,,extra: batticode-f10-frm
+Voltaggio effettivo (luminosità) lampadina.,Voltaggio effettivo (luminosità) lampadina.,U_EFF_VFL,,,extra: batticode-f10-frm
+Voltaggio effettivo (luminosità) lampadina.,Voltaggio effettivo (luminosità) lampadina.,U_EFF_VORH3,,,extra: batticode-f10-frm
+Voltaggio effettivo (luminosità) lampadina.,Voltaggio effettivo (luminosità) lampadina.,U_EFF_VORH4,,,extra: batticode-f10-frm
+Voltaggio effettivo (luminosità) lampadina. Specifica per: Abbaglianti (High Beam).,Voltaggio effettivo (luminosità) lampadina. Specifica per: Abbaglianti (High Beam).,U_EFF_FL,,,extra: batticode-f10-frm
+Voltaggio effettivo (luminosità) lampadina. Specifica per: Anabbaglianti (Low Beam).,Voltaggio effettivo (luminosità) lampadina. Specifica per: Anabbaglianti (Low Beam).,U_EFF_AL,,,extra: batticode-f10-frm
+Voltaggio effettivo (luminosità) lampadina. Specifica per: Brake Force Display (Stop Emergenza).,Voltaggio effettivo (luminosità) lampadina. Specifica per: Brake Force Display (Stop Emergenza).,U_EFF_BFD,,,extra: batticode-f10-frm
+Voltaggio effettivo (luminosità) lampadina. Specifica per: Fendinebbia Ant. (Fog Lights).,Voltaggio effettivo (luminosità) lampadina. Specifica per: Fendinebbia Ant. (Fog Lights).,U_EFF_NSW,,,extra: batticode-f10-frm
+Voltaggio effettivo (luminosità) lampadina. Specifica per: Frecce (Turn Signals).,Voltaggio effettivo (luminosità) lampadina. Specifica per: Frecce (Turn Signals).,U_EFF_FRA_H,,,extra: batticode-f10-frm
+Voltaggio effettivo (luminosità) lampadina. Specifica per: Frecce (Turn Signals).,Voltaggio effettivo (luminosità) lampadina. Specifica per: Frecce (Turn Signals).,U_EFF_FRA_V,,,extra: batticode-f10-frm
+Voltaggio effettivo (luminosità) lampadina. Specifica per: Luci Diurne (DRL).,Voltaggio effettivo (luminosità) lampadina. Specifica per: Luci Diurne (DRL).,U_EFF_TFL,,,extra: batticode-f10-frm
+Voltaggio effettivo (luminosità) lampadina. Specifica per: Luci Interne (Interior).,Voltaggio effettivo (luminosità) lampadina. Specifica per: Luci Interne (Interior).,U_EFF_IB_IL,,,extra: batticode-f10-frm
+Voltaggio effettivo (luminosità) lampadina. Specifica per: Luci Interne (Interior).,Voltaggio effettivo (luminosità) lampadina. Specifica per: Luci Interne (Interior).,U_EFF_IB_IL2,,,extra: batticode-f10-frm
+Voltaggio effettivo (luminosità) lampadina. Specifica per: Luci Posizione (Standing Lights).,Voltaggio effettivo (luminosità) lampadina. Specifica per: Luci Posizione (Standing Lights).,U_EFF_1_SL,,,extra: batticode-f10-frm
+Voltaggio effettivo (luminosità) lampadina. Specifica per: Luci Posizione (Standing Lights).,Voltaggio effettivo (luminosità) lampadina. Specifica per: Luci Posizione (Standing Lights).,U_EFF_2_SL,,,extra: batticode-f10-frm
+Voltaggio effettivo (luminosità) lampadina. Specifica per: Luci Stop (Brake Lights).,Voltaggio effettivo (luminosità) lampadina. Specifica per: Luci Stop (Brake Lights).,U_EFF_BL,,,extra: batticode-f10-frm
+Voltaggio effettivo (luminosità) lampadina. Specifica per: Luci Stop (Brake Lights).,Voltaggio effettivo (luminosità) lampadina. Specifica per: Luci Stop (Brake Lights).,U_EFF_BL_M,,,extra: batticode-f10-frm
+Voltaggio effettivo (luminosità) lampadina. Specifica per: Luci Targa (License Plate).,Voltaggio effettivo (luminosità) lampadina. Specifica per: Luci Targa (License Plate).,U_EFF_KZL,,,extra: batticode-f10-frm
+Voltaggio effettivo (luminosità) lampadina. Specifica per: Retromarcia (Reverse Lights).,Voltaggio effettivo (luminosità) lampadina. Specifica per: Retromarcia (Reverse Lights).,U_EFF_RFS,,,extra: batticode-f10-frm
+Voltaggio effettivo (luminosità) lampadina. Specifica per: Retronebbia (Rear Fog).,Voltaggio effettivo (luminosità) lampadina. Specifica per: Retronebbia (Rear Fog).,U_EFF_NSL,,,extra: batticode-f10-frm

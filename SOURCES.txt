@@ -127,6 +127,10 @@ Per source:
   URL     : https://github.com/Festiis/bimmer-coding
   Licence : see source
 
+* extra: Gennady-MyService
+  URL     : https://github.com/Gennady-Kudinov/MyService
+  Licence : see source
+
 * extra: Luckeys-app
   URL     : https://github.com/Luckeys-Smart-Hub/BMW-Diagnostic-Coding-App
   Licence : see source
@@ -140,8 +144,16 @@ Per source:
   Licence : see source
   List    : 265 entries read, 265 new rows, 0 duplicates, 0 skipped (no clean ECU/name/value)
 
+* extra: bimmer-link-g
+  URL     : https://github.com/8g6487/bimmer-link
+  Licence : see source
+
 * extra: bimmercode-planner
   URL     : https://github.com/Sect0R/bimmercode-planner
+  Licence : see source
+
+* extra: bimmerpost-g20-threads
+  URL     : -
   Licence : see source
 
 * extra: bmw-2-f10app
@@ -153,9 +165,22 @@ Per source:
   URL     : https://github.com/PolcioHubi/bmw-ai-bridge
   Licence : see source
 
+* extra: bmw-syndikat-codierdb
+  URL     : https://www.bmw-syndikat.de/bmwsyndikatforum/bmw_codieren_datenbank.asp
+  Licence : see source
+
 * extra: bmwcoding-guide
   URL     : https://github.com/SourceQuality/bmwcoding.guide
   Licence : see source
+
+* extra: bmwesys-coding-parameters
+  URL     : http://www.bmwesys.com/guides/BMW
+  Licence : see source
+
+* extra: codemybimmer-archive
+  URL     : http://codemybimmer.azurewebsites.net/Fdl/GetFdlCodes
+  Licence : see source
+  List    : 32 entries read, 0 new rows, 0 duplicates, 32 skipped (no clean ECU/name/value)
 
 * extra: diag4free
   URL     : https://github.com/tagmbh/diag4free
@@ -168,6 +193,10 @@ Per source:
 
 * extra: drive-f22-cheatsheet
   URL     : https://drive.google.com/file/d/0BwvO29oIXE6RdkwweGhKSWdRTDg
+  Licence : see source
+
+* extra: drive-g05-esys-cheat-v2
+  URL     : https://drive.google.com/file/d/1T9_k6ljPlISN-frfKJVgZaizktodsFwa
   Licence : see source
 
 * extra: freetempo-g21
