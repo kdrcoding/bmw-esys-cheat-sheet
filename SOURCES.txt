@@ -1,0 +1,208 @@
+E-Sys MAX cheat sheet pack - sources
+=====================================
+
+Built by .tools\sheet-pack\scripts\build.py. Community data, not checked by E-Sys MAX or BMW:
+test every code on a car first. For a small private group only.
+
+E-Sys MAX cheat sheets.xml : 91 modules, 1974 codes (each code once; duplicates removed: 10389)
+E-Sys MAX coding list.csv  : 1137 rows (ECU+function+value once; duplicates removed: 92)
+
+NO LICENCE STATED (used anyway on the owner's word, private group only):
+  - sangriaonur/BMW (FDL)  https://github.com/sangriaonur/BMW
+  - TMD29/BMW-Cheat-Codes_F3X (TMD29.xml)  https://github.com/TMD29/BMW-Cheat-Codes_F3X
+  - VI-Vet-Bil-AB/bmw-ai-bridge data/cheatsheets (copies of the community sheets, other bytes)  https://github.com/VI-Vet-Bil-AB/bmw-ai-bridge
+  - botho/TokenMaster-Launcher-FDL (byte-identical mirror of packetpilot cheats)  https://github.com/botho/TokenMaster-Launcher-FDL
+  - shams-in/bmw-g05-coding (README)  https://github.com/shams-in/bmw-g05-coding
+  - butterflywaltz/BMW_Coding FDL Codes/*.txt (MINI F60, 5AS VO changes)  https://github.com/butterflywaltz/BMW_Coding
+  - Google Sheet F15 coding list  https://docs.google.com/spreadsheets/d/1UreLsK1PwycTWeW6OL71HOoVpLtKtfwRMRSvlsiC8JY
+  - Google Sheet F30 coding list (Spanish, autoescaner.com)  https://docs.google.com/spreadsheets/d/1G_C7954Z4094jLdbR0QjqXQYY6w6-rToothcTUPb5Fs
+  - Google Sheet F3x coding list  https://docs.google.com/spreadsheets/d/16O4RKIMekWFCs5jPW3T_7li0yIEvgZfFI0u3l0RmSwU
+  - Google Sheet F87 coding list (free text, transcribed)  https://docs.google.com/spreadsheets/d/1TjoUmnkFYbzdcL8v2DF5fcMixHXSVWRexVV1g2ybG14
+
+Left out on purpose: shamair28/OpenCAFDMap FLM2_000043AF_G20_LCI_BaseLED_Welcome.xml (built from
+BMW CAFD factory presets) and anything else built from BMW PSdZData / E-Sys Plus files.
+
+Per source:
+
+* sangriaonur/BMW (FDL)
+  URL     : https://github.com/sangriaonur/BMW
+  Licence : NONE STATED
+  Sheet   : 423 codes read, 423 new, 0 duplicates, 0 unreadable (left out)
+
+* TMD29/BMW-Cheat-Codes_F3X (TMD29.xml)
+  URL     : https://github.com/TMD29/BMW-Cheat-Codes_F3X
+  Licence : NONE STATED
+  Sheet   : 234 codes read, 231 new, 3 duplicates, 0 unreadable (left out)
+
+* packetpilot/bmw-f community sheets (23, pinned + SHA-256 checked)
+  URL     : https://github.com/packetpilot/bmw-f (+ alexpeterson91/bmw-f Cryptocar.xml, siegester03/bmw-f SergeAA.xml)
+  Licence : GPL-3.0
+  Sheet   : 2965 codes read, 1320 new, 1642 duplicates, 3 unreadable (left out)
+
+* VI-Vet-Bil-AB/bmw-ai-bridge data/cheatsheets (copies of the community sheets, other bytes)
+  URL     : https://github.com/VI-Vet-Bil-AB/bmw-ai-bridge
+  Licence : NONE STATED (copies of GPL-3.0 sheets)
+  Sheet   : 2965 codes read, 0 new, 2962 duplicates, 3 unreadable (left out)
+
+* botho/TokenMaster-Launcher-FDL (byte-identical mirror of packetpilot cheats)
+  URL     : https://github.com/botho/TokenMaster-Launcher-FDL
+  Licence : NONE STATED (mirror of GPL-3.0 sheets)
+  Sheet   : 2823 codes read, 0 new, 2820 duplicates, 3 unreadable (left out)
+
+* shamair28/OpenCAFDMap definitions/community-cheatsheets (copies of the community sheets only)
+  URL     : https://github.com/shamair28/OpenCAFDMap
+  Licence : see repo (copies of GPL-3.0 sheets)
+  Sheet   : 2965 codes read, 0 new, 2962 duplicates, 3 unreadable (left out)
+
+* SaxMachine/fdl-scout data/codings/*.yaml
+  URL     : https://github.com/SaxMachine/fdl-scout
+  Licence : CC BY-SA 4.0 (data)
+  List    : 542 entries read, 542 new rows, 0 duplicates, 0 skipped (no clean ECU/name/value)
+
+* Dauxdu/bmw-coding e-sys/02-Codings + 03-Features
+  URL     : https://github.com/Dauxdu/bmw-coding
+  Licence : MIT
+  List    : 314 entries read, 294 new rows, 14 duplicates, 6 skipped (no clean ECU/name/value)
+
+* rweijnen/BMW-G31-coding (README)
+  URL     : https://github.com/rweijnen/BMW-G31-coding
+  Licence : MPL-2.0
+  List    : 26 entries read, 26 new rows, 0 duplicates, 0 skipped (no clean ECU/name/value)
+
+* siegester03/bmw-g-series-coding (README tables)
+  URL     : https://github.com/siegester03/bmw-g-series-coding
+  Licence : MIT
+  List    : 24 entries read, 9 new rows, 0 duplicates, 15 skipped (no clean ECU/name/value)
+  Note    : first table (15 rows) names only a feature + ECU, no parameter/value: not usable as a list row
+
+* Korni22/BMW-Coding (F-series/F3x.md, G-series/G3x.md)
+  URL     : https://github.com/Korni22/BMW-Coding
+  Licence : GPL-3.0
+  List    : 6 entries read, 5 new rows, 1 duplicates, 0 skipped (no clean ECU/name/value)
+
+* shams-in/bmw-g05-coding (README)
+  URL     : https://github.com/shams-in/bmw-g05-coding
+  Licence : NONE STATED
+  List    : 12 entries read, 12 new rows, 0 duplicates, 0 skipped (no clean ECU/name/value)
+
+* butterflywaltz/BMW_Coding FDL Codes/*.txt (MINI F60, 5AS VO changes)
+  URL     : https://github.com/butterflywaltz/BMW_Coding
+  Licence : NONE STATED
+  List    : 37 entries read, 37 new rows, 0 duplicates, 0 skipped (no clean ECU/name/value)
+
+* Google Sheet F15 coding list
+  URL     : https://docs.google.com/spreadsheets/d/1UreLsK1PwycTWeW6OL71HOoVpLtKtfwRMRSvlsiC8JY
+  Licence : NONE STATED
+  List    : 109 entries read, 73 new rows, 32 duplicates, 4 skipped (no clean ECU/name/value)
+
+* Google Sheet F30 coding list (Spanish, autoescaner.com)
+  URL     : https://docs.google.com/spreadsheets/d/1G_C7954Z4094jLdbR0QjqXQYY6w6-rToothcTUPb5Fs
+  Licence : NONE STATED
+  List    : 68 entries read, 64 new rows, 4 duplicates, 0 skipped (no clean ECU/name/value)
+
+* Google Sheet F3x coding list
+  URL     : https://docs.google.com/spreadsheets/d/16O4RKIMekWFCs5jPW3T_7li0yIEvgZfFI0u3l0RmSwU
+  Licence : NONE STATED
+  List    : 107 entries read, 67 new rows, 34 duplicates, 6 skipped (no clean ECU/name/value)
+
+* Google Sheet F87 coding list (free text, transcribed)
+  URL     : https://docs.google.com/spreadsheets/d/1TjoUmnkFYbzdcL8v2DF5fcMixHXSVWRexVV1g2ybG14
+  Licence : NONE STATED
+  List    : 21 entries read, 8 new rows, 7 duplicates, 6 skipped (no clean ECU/name/value)
+  Note    : rows 5, 6, 8, 11 (2 settings), 12 give no ECU or no value: left out
+
+* extra: DavidOJ315-bmw
+  URL     : -
+  Licence : see source
+
+* extra: bimmercode-planner
+  URL     : https://github.com/Sect0R/bimmercode-planner
+  Licence : see source
+
+* extra: bmw-2-f10app
+  URL     : https://github.com/areallylongemail2112-blip/bmw-2
+  Licence : see source
+  List    : 17 entries read, 0 new rows, 0 duplicates, 17 skipped (no clean ECU/name/value)
+
+* extra: bmwcoding-guide
+  URL     : https://github.com/SourceQuality/bmwcoding.guide
+  Licence : see source
+
+* extra: diag4free
+  URL     : https://github.com/tagmbh/diag4free
+  Licence : see source
+  List    : 232 entries read, 0 new rows, 0 duplicates, 232 skipped (no clean ECU/name/value)
+
+* extra: x3-g01-mgu
+  URL     : https://github.com/istt1899/x3
+  Licence : see source
+  List    : 17 entries read, 0 new rows, 0 duplicates, 17 skipped (no clean ECU/name/value)
+
+Codes per series in the sheet (a code with several series counts in each):
+  F030   542
+  F020   462
+  (any)  347
+  F015   314
+  F010   274
+  F025   254
+  F80    142
+  F15    141
+  F16    141
+  F25    141
+  F26    141
+  F48    141
+  F85    141
+  F86    141
+  F20    137
+  F21    137
+  F22    137
+  F23    137
+  F3     137
+  F30    137
+  F31    137
+  F32    137
+  F33    137
+  F34    137
+  F35    137
+  F36    137
+  F82    137
+  F83    137
+  F001   133
+  F007   132
+  G11    130
+  G30    130
+  F01    125
+  F02    125
+  F03    125
+  F04    125
+  F07    125
+  F016   114
+  F45    110
+  F55    110
+  F56    110
+  F57    110
+  F64    110
+  G011   106
+  F06    102
+  F10    102
+  F11    102
+  F12    102
+  F13    102
+  F18    102
+  F080   73
+  F056   70
+  S18A   69
+  G030   60
+  F082   47
+  I001   46
+  G005   24
+  G007   24
+  G020   24
+  G015   20
+  G001   19
+  F026   18
+  RR11   15
+  F03X   4
+  F08X   4
+  F045   1
+  F808   1
