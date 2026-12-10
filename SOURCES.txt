@@ -4,8 +4,8 @@ E-Sys MAX cheat sheet pack - sources
 Built by .tools\sheet-pack\scripts\build.py. Community data, not checked by E-Sys MAX or BMW:
 test every code on a car first. For a small private group only.
 
-E-Sys MAX cheat sheets.xml : 91 modules, 1974 codes (each code once; duplicates removed: 10389)
-E-Sys MAX coding list.csv  : 1137 rows (ECU+function+value once; duplicates removed: 92)
+E-Sys MAX cheat sheets.xml : 91 modules, 1967 codes (each code once; duplicates removed: 10360)
+E-Sys MAX coding list.csv  : 1402 rows (ECU+function+value once; duplicates removed: 92)
 
 NO LICENCE STATED (used anyway on the owner's word, private group only):
   - sangriaonur/BMW (FDL)  https://github.com/sangriaonur/BMW
@@ -37,22 +37,22 @@ Per source:
 * packetpilot/bmw-f community sheets (23, pinned + SHA-256 checked)
   URL     : https://github.com/packetpilot/bmw-f (+ alexpeterson91/bmw-f Cryptocar.xml, siegester03/bmw-f SergeAA.xml)
   Licence : GPL-3.0
-  Sheet   : 2965 codes read, 1320 new, 1642 duplicates, 3 unreadable (left out)
+  Sheet   : 2965 codes read, 1313 new, 1640 duplicates, 12 unreadable (left out)
 
 * VI-Vet-Bil-AB/bmw-ai-bridge data/cheatsheets (copies of the community sheets, other bytes)
   URL     : https://github.com/VI-Vet-Bil-AB/bmw-ai-bridge
   Licence : NONE STATED (copies of GPL-3.0 sheets)
-  Sheet   : 2965 codes read, 0 new, 2962 duplicates, 3 unreadable (left out)
+  Sheet   : 2965 codes read, 0 new, 2953 duplicates, 12 unreadable (left out)
 
 * botho/TokenMaster-Launcher-FDL (byte-identical mirror of packetpilot cheats)
   URL     : https://github.com/botho/TokenMaster-Launcher-FDL
   Licence : NONE STATED (mirror of GPL-3.0 sheets)
-  Sheet   : 2823 codes read, 0 new, 2820 duplicates, 3 unreadable (left out)
+  Sheet   : 2823 codes read, 0 new, 2811 duplicates, 12 unreadable (left out)
 
 * shamair28/OpenCAFDMap definitions/community-cheatsheets (copies of the community sheets only)
   URL     : https://github.com/shamair28/OpenCAFDMap
   Licence : see repo (copies of GPL-3.0 sheets)
-  Sheet   : 2965 codes read, 0 new, 2962 duplicates, 3 unreadable (left out)
+  Sheet   : 2965 codes read, 0 new, 2953 duplicates, 12 unreadable (left out)
 
 * SaxMachine/fdl-scout data/codings/*.yaml
   URL     : https://github.com/SaxMachine/fdl-scout
@@ -111,9 +111,34 @@ Per source:
   List    : 21 entries read, 8 new rows, 7 duplicates, 6 skipped (no clean ECU/name/value)
   Note    : rows 5, 6, 8, 11 (2 settings), 12 give no ECU or no value: left out
 
-* extra: DavidOJ315-bmw
-  URL     : -
+* extra: BIT-Tuning
+  URL     : https://github.com/krisna24/BIT-Tuning
   Licence : see source
+
+* extra: BMWCodingGuide
+  URL     : https://github.com/DanielIuga33/BMWCodingGuide
+  Licence : see source
+
+* extra: DavidOJ315-bmw
+  URL     : https://github.com/DavidOJ315/Bmw
+  Licence : see source
+
+* extra: Festiis
+  URL     : https://github.com/Festiis/bimmer-coding
+  Licence : see source
+
+* extra: Luckeys-app
+  URL     : https://github.com/Luckeys-Smart-Hub/BMW-Diagnostic-Coding-App
+  Licence : see source
+
+* extra: Mearman-obd
+  URL     : https://github.com/Mearman/obd
+  Licence : see source
+
+* extra: batticode-f10-frm
+  URL     : https://github.com/batticode/F10-PRELCI-CODING
+  Licence : see source
+  List    : 265 entries read, 265 new rows, 0 duplicates, 0 skipped (no clean ECU/name/value)
 
 * extra: bimmercode-planner
   URL     : https://github.com/Sect0R/bimmercode-planner
@@ -124,6 +149,10 @@ Per source:
   Licence : see source
   List    : 17 entries read, 0 new rows, 0 duplicates, 17 skipped (no clean ECU/name/value)
 
+* extra: bmw-ai-bridge
+  URL     : https://github.com/PolcioHubi/bmw-ai-bridge
+  Licence : see source
+
 * extra: bmwcoding-guide
   URL     : https://github.com/SourceQuality/bmwcoding.guide
   Licence : see source
@@ -133,26 +162,63 @@ Per source:
   Licence : see source
   List    : 232 entries read, 0 new rows, 0 duplicates, 232 skipped (no clean ECU/name/value)
 
+* extra: dotMortis-f30
+  URL     : https://github.com/dotMortis/bmw-f30-318i-b38-knowledgebase
+  Licence : see source
+
+* extra: drive-f22-cheatsheet
+  URL     : https://drive.google.com/file/d/0BwvO29oIXE6RdkwweGhKSWdRTDg
+  Licence : see source
+
+* extra: freetempo-g21
+  URL     : https://github.com/freetempo/bmw-g21
+  Licence : see source
+
+* extra: gizliozellikacma
+  URL     : https://gizliozellikacma.com/en/bmw-cheat-sheet-for-all-g-series-g20-g22-g30-etc
+  Licence : see source
+
+* extra: gsheet-bmwhat-wunschliste
+  URL     : https://docs.google.com/spreadsheets/d/1k5t1lFgtTXSFXSqg4nJd03qGoS76XcniyUgo_RT-IuY
+  Licence : see source
+
+* extra: gsheet-f15-coding-thread
+  URL     : https://docs.google.com/spreadsheets/d/1F1cGyhwl5gXU74g-avy4z7Wrif8FffhfZoGxHVye9s4
+  Licence : see source
+
+* extra: gsheet-f25-cheatsheet
+  URL     : https://docs.google.com/spreadsheet/ccc?key=0AmtiPUeimOhHdHRjWkhUOU5Lalh0RVRkcTNFTE9MS3c
+  Licence : see source
+
+* extra: handos
+  URL     : https://github.com/nojussta/handos
+  Licence : see source
+  List    : 32 entries read, 0 new rows, 0 duplicates, 32 skipped (no clean ECU/name/value)
+
+* extra: vehicle-forge-x
+  URL     : https://github.com/damunozx123-debug/vehicle-forge-x
+  Licence : see source
+
 * extra: x3-g01-mgu
   URL     : https://github.com/istt1899/x3
   Licence : see source
   List    : 17 entries read, 0 new rows, 0 duplicates, 17 skipped (no clean ECU/name/value)
 
 Codes per series in the sheet (a code with several series counts in each):
-  F030   542
-  F020   462
+  F030   540
+  F020   460
   (any)  347
   F015   314
   F010   274
   F025   254
   F80    142
-  F15    141
-  F16    141
-  F25    141
-  F26    141
-  F48    141
-  F85    141
-  F86    141
+  F15    139
+  F16    139
+  F25    139
+  F26    139
+  F48    139
+  F85    139
+  F86    139
   F20    137
   F21    137
   F22    137
@@ -169,19 +235,19 @@ Codes per series in the sheet (a code with several series counts in each):
   F83    137
   F001   133
   F007   132
-  G11    130
-  G30    130
+  G11    129
+  G30    129
   F01    125
   F02    125
   F03    125
   F04    125
   F07    125
   F016   114
-  F45    110
-  F55    110
-  F56    110
-  F57    110
-  F64    110
+  F45    109
+  F55    109
+  F56    109
+  F57    109
+  F64    109
   G011   106
   F06    102
   F10    102
@@ -189,12 +255,12 @@ Codes per series in the sheet (a code with several series counts in each):
   F12    102
   F13    102
   F18    102
-  F080   73
+  F080   72
   F056   70
   S18A   69
   G030   60
-  F082   47
-  I001   46
+  F082   46
+  I001   45
   G005   24
   G007   24
   G020   24

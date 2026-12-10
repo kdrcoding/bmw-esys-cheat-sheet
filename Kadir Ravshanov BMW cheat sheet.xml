@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- BMW E-Sys cheat sheet by Kadir Ravshanov (E-Sys MAX, esysmax.com): every code once. 91 modules, 1974 codes. Not checked: test each code on a car. -->
+<!-- BMW E-Sys cheat sheet by Kadir Ravshanov (E-Sys MAX, esysmax.com): every code once. 91 modules, 1967 codes. Not checked: test each code on a car. -->
 <FDL>
   <cafd id="0000000F" name="CAS_04" author="Kadir Ravshanov">
     <code description="DISABLE Auto Start Stop (ASS) by Default" series="F010">
@@ -127,11 +127,6 @@
     <code description="리모컨으로 크랙션" series="F001,F007,F01,F010,F02,F03,F04,F06,F07,F10,F11,F12,F13,F18">
       <group id="3002">
         <function start="1" end="1" comment="REMOTE_KEY_SPECIAL_FCT" mask="00000010b">01</function>
-      </group>
-    </code>
-    <code description="시동끄고 오디오 자동 꺼짐                                                                             --**  by 분당번개 ^^" series="F015,F025,F056,F15,F16,F25,F26,F48,F85,F86">
-      <group id="30D0">
-        <function start="2" end="2" comment="TC_LOGIC_KLR_OFF_DOOR" mask="111111!1b">01</function>
       </group>
     </code>
     <code description="배터리 용량 변경(90Ah로)" series="F015,F025,F056,F15,F16,F25,F26,F48,F85,F86">
@@ -3440,11 +3435,6 @@
         <function start="9" end="9" comment="RC_TIME_DELAY_PANIC" mask="11111111b">28</function>
       </group>
     </code>
-    <code description="패들쉬프트 활성화" series="F020,F030">
-      <group id="3190">
-        <function start="0" end="0" comment="PADDLES_VERBAUT" mask="000000001b">aktiv</function>
-      </group>
-    </code>
     <code description="Blinker indicator amount (3 flashes = 2)">
       <group id="3060">
         <function start="7" end="7" mask="00000111b">02</function>
@@ -4251,17 +4241,6 @@
         <function start="16" end="16" mask="00000010b">nicht_aktiv</function>
       </group>
     </code>
-    <code description="Disable seatbelt reminders" series="F080,F082">
-      <group id="3000">
-        <function start="15" end="15" comment="SeatBeltReminder_SBR_Fahrer" mask="0000010b">nicht_aktiv</function>
-        <function start="15" end="15" comment="SeatBeltReminder_SBR_Beifahrer" mask="00000100b">nicht_aktiv</function>
-        <function start="16" end="16" comment="SBR_PreWarning_Fahrer" mask="00000001b">nicht_aktiv</function>
-        <function start="16" end="16" comment="SBR_PreWarning_Beifahrer" mask="00000010b">nicht_aktiv</function>
-        <function start="15" end="15" comment="Initialwarnung_GWF_IW" mask="0000001b">nicht_aktiv</function>
-        <function start="15" end="15" comment="Gurtzustandsanzeige_Fahrer_GWF_GZA_FA" mask="00001000b">nicht_aktiv</function>
-        <function start="15" end="15" comment="Gurtzustandsanzeige_Beifahrer_GWF_GZA_BF" mask="00010000b">nicht_aktiv</function>
-      </group>
-    </code>
     <code description="Seatbelt reminder sound duration (0 secs)" series="F080,F082">
       <group id="3001">
         <function start="3" end="3" comment="GWF_SBR_WARNDAUER" mask="11111111b">00</function>
@@ -4792,11 +4771,6 @@
     <code description="-- TESTING -- HUD: HUD_POSITIONCHANGE_ENABLE" series="F020,F030">
       <group id="3000">
         <function start="53" end="53" comment="HUD_POSITIONCHANGE_ENABLE (défaut : nicht_aktiv)" mask="10000000b">aktiv</function>
-      </group>
-    </code>
-    <code description="-- TESTING -- HUD: SPA_ENABLE" series="F020,F030">
-      <group id="3003">
-        <function start="0" end="0" comment="SPA_ENABLE - Active l'affichage du point de commutation (défaut : nicht_aktiv)" mask="0001000b">aktiv</function>
       </group>
     </code>
     <code description="HUD에 전화, 엔터테인먼트, 음성인식 표시                                                               --**  by 분당번개 ^^" series="F020,F030,F20,F21,F22,F23,F3,F30,F31,F32,F33,F34,F35,F36,F80,F82,F83">
@@ -8064,11 +8038,6 @@
         <function start="4" end="4" comment="SBR-Prewarning_Beifahrer" mask="00000010b">00</function>
       </group>
     </code>
-    <code description="운전석 안전벨트 경고음 삭제" series="F056,F064,F45,F55,F56,F57,F64,I001">
-      <group id="3001">
-        <function start="1" end="1" comment="SeatBeltReminder_Fahrer" mask="000000010b">00</function>
-      </group>
-    </code>
     <code description="동반자석 안전벨트 경고음 삭제" series="F056,F064,F45,F55,F56,F57,F64,I001">
       <group id="3001">
         <function start="2" end="2" comment="SeatBeltReminder_Beifahrer" mask="00000001b">00</function>
@@ -9163,11 +9132,6 @@
         <function start="13" end="13" comment="FMH_WIEDERHOLSPERRE_01" mask="01000000b">01</function>
       </group>
     </code>
-    <code description="리모컨으로 트렁크 즉시 닫기" series="F015,F025,F056,F15,F16,F25,F26,F48,F85,F86">
-      <group id="30D0">
-        <function start="18" end="18" comment="RC_TIME_DELAY_BOOTLID" mask="111111!1b">01</function>
-      </group>
-    </code>
     <code description="리모컨으로 창문 열고 닫기" series="F015,F025,F056,F15,F16,F25,F26,F48,F85,F86">
       <group id="3056">
         <function start="0" end="0" comment="KOMFORTOEFFNUNG_FB" mask="01000000b">01</function>
@@ -10101,11 +10065,6 @@
     <code description="WLAN 비디오 스트리밍 설정" series="G011,G030,G11,G30">
       <group id="300C">
         <function start="9" end="9" comment="ENT_MC_WLAN_STREAM_DMP_VIDEO" mask="00000010b">01</function>
-      </group>
-    </code>
-    <code description="Gracenote DB 설치" series="G011,G030,G11,G30">
-      <group id="3000">
-        <function start="14" end="14" comment="ENT_GRACENOTE_INSTALLED" mask="010000010">01</function>
       </group>
     </code>
     <code description="PC나 USB로 Gracenote DB 설치" series="G011,G030,G11,G30">
