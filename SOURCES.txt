@@ -5,7 +5,7 @@ Built by .tools\sheet-pack\scripts\build.py. Community data, not checked by E-Sy
 test every code on a car first. For a small private group only.
 
 E-Sys MAX cheat sheets.xml : 91 modules, 1967 codes (each code once; duplicates removed: 10360)
-E-Sys MAX coding list.csv  : 1402 rows (ECU+function+value once; duplicates removed: 92)
+E-Sys MAX coding list.csv  : 2372 rows (ECU+function+value once; duplicates removed: 1103)
 
 NO LICENCE STATED (used anyway on the owner's word, private group only):
   - sangriaonur/BMW (FDL)  https://github.com/sangriaonur/BMW
@@ -115,17 +115,10 @@ Per source:
   URL     : https://github.com/krisna24/BIT-Tuning
   Licence : see source
 
-* extra: BMWCodingGuide
-  URL     : https://github.com/DanielIuga33/BMWCodingGuide
-  Licence : see source
-
 * extra: DavidOJ315-bmw
   URL     : https://github.com/DavidOJ315/Bmw
   Licence : see source
-
-* extra: Festiis
-  URL     : https://github.com/Festiis/bimmer-coding
-  Licence : see source
+  Note    : tool/feature catalog, no setting names or values
 
 * extra: Gennady-MyService
   URL     : https://github.com/Gennady-Kudinov/MyService
@@ -133,10 +126,6 @@ Per source:
 
 * extra: Luckeys-app
   URL     : https://github.com/Luckeys-Smart-Hub/BMW-Diagnostic-Coding-App
-  Licence : see source
-
-* extra: Mearman-obd
-  URL     : https://github.com/Mearman/obd
   Licence : see source
 
 * extra: batticode-f10-frm
@@ -147,91 +136,103 @@ Per source:
 * extra: bimmer-link-g
   URL     : https://github.com/8g6487/bimmer-link
   Licence : see source
+  Note    : car-link app code, no coding entries
 
 * extra: bimmercode-planner
   URL     : https://github.com/Sect0R/bimmercode-planner
   Licence : see source
+  List    : 159 entries read, 36 new rows, 7 duplicates, 116 skipped (no clean ECU/name/value)
+  Note    : categories list only BimmerCode options without setting names: skipped; expert blocks naming several modules (BDC / MGU) and placeholder values skipped
 
 * extra: bimmerpost-g20-threads
   URL     : -
   Licence : see source
+  List    : 25 entries read, 19 new rows, 5 duplicates, 1 skipped (no clean ECU/name/value)
+  Note    : hand transcribed from the posts
 
 * extra: bmw-2-f10app
   URL     : https://github.com/areallylongemail2112-blip/bmw-2
   Licence : see source
-  List    : 17 entries read, 0 new rows, 0 duplicates, 17 skipped (no clean ECU/name/value)
+  Note    : app catalog: own names and illustrative maps, no BMW setting names
 
 * extra: bmw-ai-bridge
   URL     : https://github.com/PolcioHubi/bmw-ai-bridge
   Licence : see source
+  List    : 374 entries read, 8 new rows, 10 duplicates, 356 skipped (no clean ECU/name/value)
+  Note    : fdl_names.tsv skipped: CAFD ids only, no ECU name; a names table, not codings
 
 * extra: bmw-syndikat-codierdb
   URL     : https://www.bmw-syndikat.de/bmwsyndikatforum/bmw_codieren_datenbank.asp
   Licence : see source
+  List    : 170 entries read, 94 new rows, 8 duplicates, 68 skipped (no clean ECU/name/value)
+  Note    : value column = the possible values the database lists, not one chosen value
 
 * extra: bmwcoding-guide
   URL     : https://github.com/SourceQuality/bmwcoding.guide
   Licence : see source
+  List    : 35 entries read, 22 new rows, 0 duplicates, 13 skipped (no clean ECU/name/value)
+  Note    : hand transcribed from the markdown tables
 
 * extra: bmwesys-coding-parameters
   URL     : http://www.bmwesys.com/guides/BMW
   Licence : see source
+  List    : 1320 entries read, 467 new rows, 766 duplicates, 87 skipped (no clean ECU/name/value)
 
 * extra: codemybimmer-archive
   URL     : http://codemybimmer.azurewebsites.net/Fdl/GetFdlCodes
   Licence : see source
-  List    : 32 entries read, 0 new rows, 0 duplicates, 32 skipped (no clean ECU/name/value)
+  List    : 52 entries read, 28 new rows, 17 duplicates, 7 skipped (no clean ECU/name/value)
 
 * extra: diag4free
   URL     : https://github.com/tagmbh/diag4free
   Licence : see source
-  List    : 232 entries read, 0 new rows, 0 duplicates, 232 skipped (no clean ECU/name/value)
-
-* extra: dotMortis-f30
-  URL     : https://github.com/dotMortis/bmw-f30-318i-b38-knowledgebase
-  Licence : see source
+  Note    : diagnosis guides (German), no coding entries
 
 * extra: drive-f22-cheatsheet
   URL     : https://drive.google.com/file/d/0BwvO29oIXE6RdkwweGhKSWdRTDg
   Licence : see source
+  List    : 165 entries read, 69 new rows, 61 duplicates, 35 skipped (no clean ECU/name/value)
 
 * extra: drive-g05-esys-cheat-v2
   URL     : https://drive.google.com/file/d/1T9_k6ljPlISN-frfKJVgZaizktodsFwa
   Licence : see source
+  List    : 112 entries read, 101 new rows, 9 duplicates, 2 skipped (no clean ECU/name/value)
 
 * extra: freetempo-g21
   URL     : https://github.com/freetempo/bmw-g21
   Licence : see source
+  Note    : BimmerCode option lists (no setting names)
 
 * extra: gizliozellikacma
   URL     : https://gizliozellikacma.com/en/bmw-cheat-sheet-for-all-g-series-g20-g22-g30-etc
   Licence : see source
+  List    : 29 entries read, 18 new rows, 3 duplicates, 8 skipped (no clean ECU/name/value)
 
 * extra: gsheet-bmwhat-wunschliste
   URL     : https://docs.google.com/spreadsheets/d/1k5t1lFgtTXSFXSqg4nJd03qGoS76XcniyUgo_RT-IuY
   Licence : see source
+  List    : 24 entries read, 22 new rows, 2 duplicates, 0 skipped (no clean ECU/name/value)
+  Note    : a wish list: only cells that write NAME to/= value under a single ECU are kept
 
 * extra: gsheet-f15-coding-thread
   URL     : https://docs.google.com/spreadsheets/d/1F1cGyhwl5gXU74g-avy4z7Wrif8FffhfZoGxHVye9s4
   Licence : see source
+  List    : 157 entries read, 48 new rows, 92 duplicates, 17 skipped (no clean ECU/name/value)
 
 * extra: gsheet-f25-cheatsheet
   URL     : https://docs.google.com/spreadsheet/ccc?key=0AmtiPUeimOhHdHRjWkhUOU5Lalh0RVRkcTNFTE9MS3c
   Licence : see source
+  List    : 43 entries read, 14 new rows, 18 duplicates, 11 skipped (no clean ECU/name/value)
 
 * extra: handos
   URL     : https://github.com/nojussta/handos
   Licence : see source
-  List    : 32 entries read, 0 new rows, 0 duplicates, 32 skipped (no clean ECU/name/value)
-
-* extra: vehicle-forge-x
-  URL     : https://github.com/damunozx123-debug/vehicle-forge-x
-  Licence : see source
+  List    : 37 entries read, 24 new rows, 13 duplicates, 0 skipped (no clean ECU/name/value)
 
 * extra: x3-g01-mgu
   URL     : https://github.com/istt1899/x3
   Licence : see source
-  List    : 17 entries read, 0 new rows, 0 duplicates, 17 skipped (no clean ECU/name/value)
+  Note    : app catalog: feature + ECU only, no setting names or values
 
 Codes per series in the sheet (a code with several series counts in each):
   F030   540
