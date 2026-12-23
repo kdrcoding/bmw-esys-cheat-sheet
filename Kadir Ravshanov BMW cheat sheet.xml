@@ -1535,7 +1535,7 @@
     </code>
     <code description="다이나믹 브레이크등 켜기" series="F001,F007,F010">
       <group id="3050">
-        <function start="23" end="23" comment="ESS_ERSCHEINUNGSBILD" mask="01110000b">bremslicht_blinkend</function>
+        <function start="23" end="23" comment="ESS_ERSCHEINUNGSBILD" mask="01110000b">02</function>
         <function start="24" end="24" comment="ESS_GESCHW_SCHWELLE" mask="01111111b">US</function>
         <function start="21" end="21" comment="ESS_ON_VERZ" mask="00011111b">04</function>
         <function start="22" end="22" comment="ESS_OFF_VERZ" mask="00011111b">04</function>
@@ -2804,8 +2804,8 @@
     </code>
     <code description="Feux anti-brouillard: active cornering lights" series="F020,F030">
       <group id="3073">
-        <function start="218" end="218" comment="C_CLC_ENA (default: F020_enable)" mask="00000010b">F020_enable</function>
-        <function start="66" end="66" comment="C_BLC_ENA (default: F020_enable)" mask="00000001b">F020_enable</function>
+        <function start="218" end="218" comment="C_CLC_ENA (default: F020_enable)" mask="00000010b">01</function>
+        <function start="66" end="66" comment="C_BLC_ENA (default: F020_enable)" mask="00000001b">01</function>
       </group>
       <group id="3066">
         <function start="0" end="0" comment="KL_ENABLE_LI (default: KL_Ein)" mask="00000001b">KL_Ein</function>
@@ -2856,8 +2856,8 @@
     </code>
     <code description="Feux anti-brouillard: désactive cornering lights" series="F020,F030">
       <group id="3073">
-        <function start="218" end="218" comment="C_CLC_ENA (default: F020_enable)" mask="00000010b">F020_disable</function>
-        <function start="66" end="66" comment="C_BLC_ENA (default: F020_enable)" mask="00000001b">F020_disable</function>
+        <function start="218" end="218" comment="C_CLC_ENA (default: F020_enable)" mask="00000010b">00</function>
+        <function start="66" end="66" comment="C_BLC_ENA (default: F020_enable)" mask="00000001b">00</function>
       </group>
       <group id="3066">
         <function start="0" end="0" comment="KL_ENABLE_LI (default: KL_Ein)" mask="00000001b">KL_Aus</function>
@@ -6392,37 +6392,37 @@
     </code>
     <code description="Changes animation to BMW Connected Drive" series="F025">
       <group id="3001">
-        <function start="62" end="62" comment="STARTUP_EMBLEM" mask="01111000b">variant_6</function>
+        <function start="62" end="62" comment="STARTUP_EMBLEM" mask="01111000b">06</function>
       </group>
     </code>
     <code description="Changes animation to BMW i" series="F025">
       <group id="3001">
-        <function start="62" end="62" comment="STARTUP_EMBLEM" mask="01111000b">variant_3</function>
+        <function start="62" end="62" comment="STARTUP_EMBLEM" mask="01111000b">03</function>
       </group>
     </code>
     <code description="Changes animation to Rolls-Royce" series="F025">
       <group id="3001">
-        <function start="62" end="62" comment="STARTUP_EMBLEM" mask="01111000b">variant_5</function>
+        <function start="62" end="62" comment="STARTUP_EMBLEM" mask="01111000b">05</function>
       </group>
     </code>
     <code description="Changes animation to MINI" series="F025">
       <group id="3001">
-        <function start="62" end="62" comment="STARTUP_EMBLEM" mask="01111000b">variant_4</function>
+        <function start="62" end="62" comment="STARTUP_EMBLEM" mask="01111000b">04</function>
       </group>
     </code>
     <code description="Changes animation to BMW Brown Theme" series="F025">
       <group id="3001">
-        <function start="62" end="62" comment="STARTUP_EMBLEM" mask="01111000b">variant_8</function>
+        <function start="62" end="62" comment="STARTUP_EMBLEM" mask="01111000b">08</function>
       </group>
     </code>
     <code description="Changes animation to BMW White Theme" series="F025">
       <group id="3001">
-        <function start="62" end="62" comment="STARTUP_EMBLEM" mask="01111000b">variant_7</function>
+        <function start="62" end="62" comment="STARTUP_EMBLEM" mask="01111000b">07</function>
       </group>
     </code>
     <code description="Changes animation to Merry Xmas and a Happy New Year" series="F025">
       <group id="3001">
-        <function start="62" end="62" comment="STARTUP_EMBLEM" mask="01111000b">variant_9</function>
+        <function start="62" end="62" comment="STARTUP_EMBLEM" mask="01111000b">09</function>
       </group>
     </code>
     <code description="Sets the sound notification signal to BMW i" series="F025">
@@ -7350,7 +7350,7 @@
     </code>
     <code description="Sets emergency braking to EU Spec, Flashing instead of Two-Stage" series="F025">
       <group id="3050">
-        <function start="23" end="23" comment="ESS_ERSCHEINUNGSBILD" mask="01110000b">bremslicht_blinkend</function>
+        <function start="23" end="23" comment="ESS_ERSCHEINUNGSBILD" mask="01110000b">02</function>
       </group>
     </code>
     <code description="Set Emergency Braking to US Spec" series="F025">
@@ -7820,9 +7820,9 @@
     </code>
     <code description="ENABLE HUD Distance Info (Part 3 of 3. See KOMBI and KAFAS2)" series="F010,F015">
       <group id="3060">
-        <function start="1" end="1" comment="werte=01" mask="00000010b">IBRAKE_STAT_on_F010</function>
-        <function start="1" end="1" comment="werte=01" mask="00000100b">F010</function>
-        <function start="1" end="1" comment="werte=01" mask="00011000b">01</function>
+        <function start="1" end="1" comment="SEND_STATUS_IBRAKE" mask="00000010b">01</function>
+        <function start="1" end="1" comment="SEND_PARAM_IBRAKE" mask="00000100b">01</function>
+        <function start="1" end="1" comment="DISPLAY_HEADWAY_DISTANCE" mask="00011000b">01</function>
       </group>
     </code>
     <code description="DISABLE HUD Distance Info (Part 3 of 3. See KOMBI and KAFAS2)" series="F010,F015">
@@ -8691,7 +8691,7 @@
     <code description="F15 - ENABLE Variable Light Distribution (VLD)" series="F015">
       <group id="3073">
         <function start="40" end="42" mask="11111111b">9C, 9C, 9C</function>
-        <function start="152" end="152" mask="00000001b">F015ENABLE</function>
+        <function start="152" end="152" mask="00000001b">01</function>
       </group>
     </code>
     <code description="DISABLE Auto Start/Stop (ASS) at every startup (Comfort Mode)" series="F015">
@@ -9594,12 +9594,12 @@
     </code>
     <code description="Low default distance value for adaptive cruise control" series="G011,G030">
       <group id="3000">
-        <function start="0" end="0" comment="C_Abstandsstufe_init" mask="11111111b">Stufe1</function>
+        <function start="0" end="0" comment="C_Abstandsstufe_init" mask="11111111b">01</function>
       </group>
     </code>
     <code description="Factory default distance value for adaptive cruise control" series="G011,G030">
       <group id="3000">
-        <function start="0" end="0" comment="C_Abstandsstufe_init" mask="11111111b">Stufe3</function>
+        <function start="0" end="0" comment="C_Abstandsstufe_init" mask="11111111b">03</function>
       </group>
     </code>
   </cafd>
@@ -11688,7 +11688,7 @@
     </code>
     <code description="Disable Night Vision Legal Disclaimer" series="S18A">
       <group id="300A">
-        <function start="12" end="12" comment="werte=00" mask="11111111b">kein_ld</function>
+        <function start="12" end="12" comment="MACRO_NIVICAM_LDISCLAIMER" mask="11111111b">00</function>
       </group>
     </code>
     <code description="Disable Camera Legal Disclaimer" series="S18A">
